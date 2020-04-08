@@ -1,0 +1,25 @@
+    METRIC_CALL(times, function, args...)
+
+This macro call a function repeated times and measure all the time to run. Like the example below:
+
+```c
+#include <stdio.h>
+#include "metric.h"
+
+void example(char *msg, int n)
+{
+  sprintf(msg, "|%d|", n);
+}
+
+int main(void)
+{
+  char test[64];
+  METRIC_CALL(10, example, test, 456);
+  return 0;
+}
+```
+Output:
+```
+<BENCH> tst.c: example x 10000
+        2193 clocks, 0.00219100 secs
+```
