@@ -1,5 +1,5 @@
 Esta é a documentação do metric, um conjunto de macros para fazer testes unitários (_unit tests_) e testes de performance (_benchmarks_) na linguagem C.
-Estes macros foram testados no C99 e funcionam adequadamente, eu não tenho nenhuma intenção the fazê-lo compatível com o C90 (embora seja realmente muito simples fazer isso, caso você precise).
+Estes macros foram testados no C99 e funcionam adequadamente, eu não tenho nenhuma intenção de fazê-lo compatível com o C90 (embora seja realmente muito simples fazer isso, caso você precise).
 
 No momento da inclusão do cabeçalho `metric.h`, os seguintes macros são verificados:
 
