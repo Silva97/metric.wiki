@@ -14,7 +14,7 @@ void example(char *msg, int n)
 int main(void)
 {
   char test[64];
-  METRIC_CALL(10, example, test, 456);
+  METRIC_CALL(10000, example, test, 456);
   return 0;
 }
 ```
