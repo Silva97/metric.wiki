@@ -17,19 +17,20 @@ If you need to measure the performance of a routine or part of the code, these m
 ## Useful macros
 Some useful macros were created to any other usage.
 
-* [[METRIC_LOG|[English]-METRIC_LOG]] (format, ...) -- Display a log message.
+* [[METRIC_LOG|[English]-METRIC_LOG]] (format, ...) -- Displays a log message.
 
 ## Unit tests' macros
 The libc have the `<assert.h>` header file and this has the `assert` function-like macro, but it is too simple to do unit tests.
 
 * [[METRIC_TEST|[English]-METRIC_TEST]] (test_name) -- Run a test function.
+* [[METRIC_TEST_END|[English]-METRIC_TEST]] () -- Displays status about failures and successes.
 * [[METRIC_TEST_FAIL|[English]-METRIC_TEST]] (message) -- Inside a test function, stop it with the fail status.
 * [[METRIC_TEST_OK|[English]-METRIC_TEST]] (message) -- Like above, but with success status.
 * [[METRIC_ASSERT|[English]-METRIC_ASSERT]] (expression) -- Fail the test function if the expression is false.
 * [[METRIC_ASSERT_ARRAY|[English]-METRIC_ASSERT]] (array1, array2, size) -- Fail if the arrays are not equal.
 * [[METRIC_ASSERT_STRING|[English]-METRIC_ASSERT]] (string1, string2) -- Fail if the strings are not equal.
 
-> The `metric.h` header defines the type `test_t` that should be used as the return type of a test function.
+> The `metric.h` header defines the type `test_t` that should be used as the return type of a test function. The global static variables `metric_count_tests_fail` and `metric_count_tests_ok` can be used to read tests that failed and succeed, respectively.
 
 Any assert macro can only be used inside a test function. The prototype of a test function is:
 
