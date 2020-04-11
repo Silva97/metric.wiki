@@ -24,13 +24,14 @@ Alguns macros úteis foram criados para qualquer outro uso.
 A libc tem o cabeçalho `<assert.h>` e ele tem o macro `assert`, mas isso é muito simples para fazer testes unitários.
 
 * [[METRIC_TEST|[Portuguese]-METRIC_TEST]] (test_name) -- Executa uma função de teste.
+* [[METRIC_TEST_END|[Portuguese]-METRIC_TEST]] () -- Exibe o status de falhas e sucessos.
 * [[METRIC_TEST_FAIL|[Portuguese]-METRIC_TEST]] (message) -- Dentro de uma função de teste, a finaliza com o _status_ de falha.
 * [[METRIC_TEST_OK|[Portuguese]-METRIC_TEST]] (message) -- Como o de cima, porém com o _status_ de sucesso.
 * [[METRIC_ASSERT|[Portuguese]-METRIC_ASSERT]] (expression) -- Falha a função de teste se a expressão for falsa.
 * [[METRIC_ASSERT_ARRAY|[Portuguese]-METRIC_ASSERT]] (array1, array2, size) -- Falha se as _arrays_ não forem iguais.
 * [[METRIC_ASSERT_STRING|[Portuguese]-METRIC_ASSERT]] (string1, string2) -- Falha se as _strings_ não forem iguais.
 
-> O cabeçalho `metric.h` define o tipo `test_t` que deve ser usado como o tipo de retorno de uma função de teste.
+> O cabeçalho `metric.h` define o tipo `test_t` que deve ser usado como o tipo de retorno de uma função de teste. As variáveis globais _static_ `metric_count_tests_fail` e `metric_count_tests_ok` podem ser usadas para ler o número de tests que falharam e foram bem-sucedidos, respectivamente.
 
 Qualquer macro de _assert_ só pode ser usado dentro de uma função de teste. O protótipo de uma função de teste é:
 
