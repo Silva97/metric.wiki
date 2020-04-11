@@ -22,6 +22,6 @@ int main(void)
 Saída:
 
 ```
-<BENCH> tst.c: example x 10000
-        2193 clocks, 0.00219100 secs
+<BENCH> tst.c: example(test, 456) x 10000
+        2292 clocks, 0.00229000 secs
 ```
