@@ -18,6 +18,7 @@ Se você precisa medir a performance de uma rotina ou parte do código, estes ma
 Alguns macros úteis foram criados para qualquer outro uso.
 
 * [[METRIC_LOG|[Portuguese]-METRIC_LOG]] (format, ...) -- Mostra uma mensagem de _log_.
+* [[METRIC_LOG_ARRAY|[Portuguese]-METRIC_LOG]] (mask, array, length) -- Exibe o conteúdo da _array_.
 
 ## Macros de testes unitários
 
