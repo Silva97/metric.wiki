@@ -1,8 +1,10 @@
     METRIC_TEST(test_name);
+    METRIC_TEST_END();
     METRIC_TEST_FAIL(message);
     METRIC_TEST_OK(message);
 
-Runs a test function and prints your status at the end. A test function returns the status, and the macros `METRIC_TEST_FAIL` and `METRIC_TEST_OK` can be used to set this status. The execution of theses macros do the function stops the execution.
+`METRIC_TEST` runs a test function and prints your status at the end. A test function returns the status, and the macros `METRIC_TEST_FAIL` and `METRIC_TEST_OK` can be used to set this status. The execution of theses macros do the function stops the execution.
+The macro `METRIC_TEST_END` can be used at the end of all tests to display status about tests' failures and successes.
 
 A test function should have `test_t` type of return and no have parameters.
 
@@ -38,6 +40,7 @@ int main(void)
 {
   METRIC_TEST(test_go_fail);
   METRIC_TEST(test_go_success);
+  METRIC_TEST_END();
   return 0;
 }
 ```
@@ -49,4 +52,6 @@ Output:
 [FAIL] x is less than 5
 <TEST> tst.c:29: test_go_success
 [ OK ] x is the bigger \o/
+
+Tests: 2 | Failures: 1 | Successes: 1
 ```
