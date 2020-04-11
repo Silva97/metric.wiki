@@ -18,6 +18,7 @@ If you need to measure the performance of a routine or part of the code, these m
 Some useful macros were created to any other usage.
 
 * [[METRIC_LOG|[English]-METRIC_LOG]] (format, ...) -- Displays a log message.
+* [[METRIC_LOG_ARRAY|[English]-METRIC_LOG]] (mask, array, length) -- Displays the array's content.
 
 ## Unit tests' macros
 The libc have the `<assert.h>` header file and this has the `assert` function-like macro, but it is too simple to do unit tests.
