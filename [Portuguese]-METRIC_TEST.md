@@ -4,7 +4,7 @@
     METRIC_TEST_OK(message);
 
 `METRIC_TEST` executa uma função de teste e imprime o status no final. Uma função de teste retorna o seu status, e os macros `METRIC_TEST_FAIL` e `METRIC_TEST_OK` podem ser usados para definir este status. A execução destes macros faz a função parar a execução.
-O macro `METRIC_TEST_END` pode ser usado no final de todos os testes para mostrar status de testes bem sucedidos e testes falhados.
+O macro `METRIC_TEST_END` pode ser usado no final de todos os testes para mostrar status de testes bem sucedidos e testes falhados. Esse macro retorna da **main** o número de testes que falharam.
 
 Uma função de teste deve ter o tipo de retorno `test_t` e não ter parâmetros.
 
@@ -41,7 +41,6 @@ int main(void)
   METRIC_TEST(test_go_fail);
   METRIC_TEST(test_go_success);
   METRIC_TEST_END();
-  return 0;
 }
 ```
 
