@@ -1,6 +1,6 @@
     METRIC_CALL(times, function, args...)
 
-This macro call a function repeated times and measure all the time to run. Like the example below:
+This macro call a function repeated times and show the minimum measured time to run the function. Like the example below:
 
 ```c
 #include <stdio.h>
@@ -21,5 +21,5 @@ int main(void)
 Output:
 ```
 <BENCH> tst.c: example(test, 456) x 10000
-        2292 clocks, 0.00229000 secs
+        92 clocks, 0.00009000 secs
 ```
